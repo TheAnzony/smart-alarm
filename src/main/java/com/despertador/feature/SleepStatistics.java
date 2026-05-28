@@ -31,7 +31,7 @@ public class SleepStatistics {
     public void registerSnooze(String alarmId) {
         getLastRecord(alarmId).ifPresent(r -> {
             r.incrementSnooze();
-            System.out.println("[ESTADÍSTICAS] Snooze registrado para alarma " + alarmId.substring(0, 8));
+            System.out.println("[ESTADÍSTICAS] Snooze registrado para alarma " + alarmId.substring(0, Math.min(8, alarmId.length())));
         });
     }
 
