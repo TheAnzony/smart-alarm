@@ -51,7 +51,8 @@ public class SleepRecord {
 
     @Override
     public String toString() {
+        String shortId = alarmId.substring(0, Math.min(8, alarmId.length()));
         return String.format("SleepRecord{alarm='%s', slept=%.1fh, snoozes=%d, punctuality=%+dmin}",
-                alarmId.substring(0, 8), getHoursSlept(), snoozeCount, getPunctualityMinutes());
+                shortId, getHoursSlept(), snoozeCount, getPunctualityMinutes());
     }
 }
