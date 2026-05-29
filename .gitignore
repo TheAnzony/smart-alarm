@@ -2,6 +2,9 @@
 target/
 *.class
 
+# Dependencias locales (JUnit standalone usado sin Maven)
+lib/
+
 # Maven
 .mvn/
 mvnw
